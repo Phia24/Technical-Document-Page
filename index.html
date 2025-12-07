@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technical Documentation Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav id="navbar">
+    <header>
+      <h1>Documentation Menu<h1>
+    </header>
+    <ul>
+        <li><a class="nav-link" href="#Introduction">Introduction</a></li>
+        <li><a class="nav-link" href="#Setup">Setup</a></li>
+        <li><a class="nav-link" href="#Usage">Usage</a></li>
+        <li><a class="nav-link" href="#API_Reference">API Reference</a></li>
+        <li><a class="nav-link" href="#Examples">Examples</a></li>
+    </ul>
+
+</nav>
+
+  <main id="main-doc">
+
+    <section class="main-section" id="Introduction">
+      <header>
+        <h2>Introduction</h2>
+      </header>
+      <p>This section introduces the purpose of this technical documentation page.</p>
+      <p>The project demonstrates structure and layout requirements from FreeCodeCamp.</p>
+      <p>You will find multiple examples, explanations, and code snippets.</p>
+      <p>Each section follows all mandatory documentation rules.</p>
+      <p>The navigation links will take you to their respective sections.</p>
+      <code>console.log("Welcome to the Introduction section");</code>
+      <ul>
+        <li>Overview of the system</li>
+        <li>Project goal</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Setup">
+      <header>Setup</header>
+      <p>This section explains how to set up the system.</p>
+      <p>You may install dependencies using a package manager.</p>
+      <p>Follow the installation steps provided below.</p>
+      <code>npm install sample-system</code>
+      <ul>
+        <li>Install Node.js</li>
+        <li>Download project files</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Usage">
+      <header>Usage</header>
+      <p>This section describes how to use the project after installation.</p>
+      <p>You can import the module in your JavaScript file.</p>
+      <p>Then call the provided functions to execute the program.</p>
+      <code>import { runSample } from "sample-system";</code>
+      <ul>
+        <li>Run main functions</li>
+        <li>Enable optional flags</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="API_Reference">
+      <header>API Reference</header>
+      <p>This section lists the primary functions of the API.</p>
+      <p>The main function accepts configuration options.</p>
+      <code>runSample({ debug: true });</code>
+      <ul>
+        <li>Function parameters</li>
+        <li>Return values</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Examples">
+      <header>Examples</header>
+      <p>This section contains working examples.</p>
+      <p>Use these examples as a reference when building your own project.</p>
+      <code>runSample({ mode: "example" });</code>
+      <ul>
+        <li>Basic example</li>
+        <li>Advanced usage</li>
+      </ul>
+    </section>
+
+  </main>
+
+</body>
+</html>
