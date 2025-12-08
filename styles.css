@@ -1,6 +1,6 @@
 body {
   font-family: Arial, sans-serif;
-  margin: 0;
+  margin: 15px;
   padding: 0;
   background: #f7f7f7;
   display: flex;
@@ -50,7 +50,7 @@ body {
 }
 
 code {
-  background: #eee;
+  background: #ccc;
   padding: 4px 6px;
   border-radius: 4px;
   display: block;
@@ -68,39 +68,17 @@ li {
   margin: 6px 0;
 }
 
-
-@media screen (max-width: 768px) {
-  #navbar {
-    width: 160px;
-    padding: 15px;
-  }
-
-  #navbar header {
-    font-size: 18px;
-  }
-
-  #main-doc {
-    margin-left: 180px;
-    padding: 15px;
-  }
-
-  .main-section header {
-    font-size: 20px;
-  }
-
-  body {
+@media (max-width: 700px) {
+  #navbar ul {
     flex-direction: column;
+    gap: 10px;
   }
 
-  #navbar {
-    position: relative;
-    height: auto;
-    width: 100%;
+  #welcome-section h1 {
+    font-size: 2.2rem;
   }
 
-  #main-doc {
-    margin-left: 0;
+  .project-tile {
+    max-width: 90%;
   }
 }
-
-
